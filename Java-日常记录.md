@@ -3,3 +3,27 @@
 
 java编程思想和Java核心感觉不容易学，也没办法知道自己学到什么程度，对新手不友好还是过段时间打好基础再看。
 明天看看java程序设计基础，感受如何。
+
+10/21/2017
+1.数值类型转换
+  如果运算对象之一是double，就将另一个转换为double。
+  否则：float，long，int。
+如：1/2=0；1.0/2=0.5
+
+double f =4.5；
+int i=(int)f;//i的数值是4.5.
+
+System.out.print("He said /"Java is fun/"");//输出 He said "Java is fun"
+
+char能表示字符，string则表示字符串。
+
+如何声明string的变量和如何将字符串赋值给变量以及如何连接字符串。
+String message="welcome"+"to java";  //message=welcome to java.
+message+="and java is fun";//message welcome to java and java is fun.
+
+
+
+
+
+
+
