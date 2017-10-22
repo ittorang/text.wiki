@@ -21,6 +21,19 @@ char能表示字符，string则表示字符串。
 String message="welcome"+"to java";  //message=welcome to java.
 message+="and java is fun";//message welcome to java and java is fun.
 
+### 22/10/2017
+  从输入对话框获取输入：
+  `import javax.swing.JOptionPans;`
+  `String output="";`
+  `JOptionPane.showMessageDialog(null,output);`
+  从控制台获取输入：
+  `import java.util.scanner;`
+  `Scanner scanner=new Scanner(System.in);`
+  `double b=scanner.nextDouble();`
+
+  
+ 
+
 
 
 
