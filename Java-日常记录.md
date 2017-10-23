@@ -29,7 +29,13 @@ message+="and java is fun";//message welcome to java and java is fun.
   从控制台获取输入：
   `import java.util.scanner;`
   `Scanner scanner=new Scanner(System.in);`
-  `double b=scanner.nextDouble();`
+  `double b=scanner.nextDouble();
+## 10/23/2017
+   java.swing.JOptionPane;、\\引入JOptionPane
+   String string=JOptionPane.showInputDialog("Message");\\创建对话框，返回string；
+   double double=Double.parseDouble(string);\\string转化换数据类型；
+   string string=Message;\\数据类型转换string;
+   JOptionPane.showMessageDialog(string);  \\在窗口显示string；
 
   
  
