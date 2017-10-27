@@ -38,7 +38,13 @@ message+="and java is fun";//message welcome to java and java is fun.
    JOptionPane.showMessageDialog(string);  \\在窗口显示string；
 
   
- 
+ ## 10/27/2017
+  print(a<b? ""+num:"  "+num);
+  System.exit(0); //退出程序。
+  System.out.println();//调用光标移到下一行；
+  continue；break；
+  
+
 
 
 
